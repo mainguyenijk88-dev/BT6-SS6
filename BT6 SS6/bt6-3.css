@@ -1,0 +1,23 @@
+
+main {
+    
+background-color: rgb(235, 228, 221);
+}
+img{
+    margin: 30px;
+}
+p {
+
+    bottom: 50px;
+
+}
+h2 {
+    width: 690px;
+}
+h4 {
+    width: 690px;
+}
+summary{
+   
+    color: blue;
+}

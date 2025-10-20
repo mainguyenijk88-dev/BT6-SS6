@@ -1,0 +1,26 @@
+
+.title{
+    border-left: 5px solid orangered; 
+}
+body{
+    background-color: rgb(247, 245, 245);
+    width: 650px;
+}
+div{
+    
+    position: relative ;
+}
+h2{
+    background:linear-gradient(180deg,rgba(255, 255, 255, 1) 36%, rgba(206, 206, 206, 1) 88% );
+    position: absolute;
+    bottom: 0;
+    color: rgb(1, 10, 19);
+    left: 0;
+    right: 0;
+}
+p{
+    font-weight: 900;
+}
+img{
+    width: 100%;
+}
